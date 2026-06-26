@@ -1,0 +1,91 @@
+.recommendations-container {
+    background: #f9fafb;
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin-top: 1.5rem;
+    border: 1px solid #e5e7eb;
+  }
+  
+  .recommendations-container h3 {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+    color: #1f2937;
+    font-size: 1.125rem;
+  }
+  
+  .recommendations-container h3 svg {
+    color: #f59e0b;
+  }
+  
+  .recommendation-section {
+    margin-bottom: 1.5rem;
+  }
+  
+  .recommendation-section:last-child {
+    margin-bottom: 0;
+  }
+  
+  .recommendation-section h4 {
+    font-size: 0.875rem;
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  
+  .recommendation-section.strengths h4 {
+    color: #10b981;
+  }
+  
+  .recommendation-section.improvements h4 {
+    color: #f59e0b;
+  }
+  
+  .recommendation-section.suggested-skills h4 {
+    color: #8b5cf6;
+  }
+  
+  .recommendation-section ul {
+    list-style: none;
+    padding-left: 0;
+  }
+  
+  .recommendation-section li {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 0;
+    color: #4b5563;
+    font-size: 0.875rem;
+  }
+  
+  .recommendation-section li svg {
+    flex-shrink: 0;
+  }
+  
+  .recommendation-section.strengths li svg {
+    color: #10b981;
+  }
+  
+  .recommendation-section.improvements li svg {
+    color: #f59e0b;
+  }
+  
+  .suggested-skills .skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 0.5rem;
+  }
+  
+  .suggested-skill {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 0.25rem 0.75rem;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 500;
+  }

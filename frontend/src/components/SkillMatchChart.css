@@ -1,0 +1,40 @@
+.skill-chart-container {
+    margin: 1.5rem 0;
+    background: white;
+    border-radius: 12px;
+    padding: 1rem;
+  }
+  
+  .chart-placeholder {
+    text-align: center;
+    padding: 2rem;
+    color: #9ca3af;
+    font-size: 0.875rem;
+  }
+  
+  /* Recharts custom styles */
+  .recharts-wrapper {
+    margin: 0 auto;
+  }
+  
+  .recharts-legend-wrapper {
+    bottom: 0 !important;
+  }
+  
+  .recharts-default-legend {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+  }
+  
+  .recharts-legend-item {
+    cursor: default !important;
+  }
+  
+  .recharts-tooltip-wrapper {
+    background: white !important;
+    border-radius: 8px !important;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1) !important;
+    border: none !important;
+  }

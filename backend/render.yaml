@@ -1,0 +1,12 @@
+# render.yaml
+services:
+  - type: web
+    name: ai-resume-analyzer-backend
+    env: docker
+    region: oregon
+    plan: starter
+    buildCommand: docker build -t ai-resume-analyzer-backend .
+    startCommand: docker run -p 8000:8000 ai-resume-analyzer-backend
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.10.0
